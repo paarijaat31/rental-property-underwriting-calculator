@@ -209,6 +209,8 @@ If images are not visible in your checkout, build the workbook first and capture
 
 You understand the central business logic when you can explain why leverage does not change NOI, why a higher exit cap rate reduces value, and why an attractive IRR can coexist with weak DSCR.
 
+For a complete numerical walkthrough and answer key, use the [learning-verification guide](docs/learning_verification.md).
+
 ## Deployment and sharing
 
 This is a local Excel/Python project; it needs no server or secrets. Distribute the generated `.xlsx` together with this repository so recipients retain methodology, sample data, and tests. For a static portfolio page, publish the README and screenshots through GitHub Pages; provide the workbook as a release asset or repository download. Do not present public benchmarks as live unless the retrieval process and as-of label have also been refreshed.
@@ -228,6 +230,7 @@ This basic model uses deterministic scenarios rather than probability distributi
 - [Limitations](docs/limitations.md)
 - [Source log](docs/source_log.csv)
 - [Decision checklist](docs/decision_checklist.md)
+- [Worked learning verification](docs/learning_verification.md)
 - [Two-minute demonstration](docs/demo_script.md)
 - [Interview questions](docs/interview_questions.md)
 
