@@ -1,0 +1,9 @@
+data_type,expense_id,expense_name,calculation_basis,annual_amount,percentage_rate,included_in_noi
+SYNTHETIC,TAX,Property tax,FIXED_ANNUAL,8400,0,TRUE
+SYNTHETIC,INS,Insurance,FIXED_ANNUAL,2400,0,TRUE
+SYNTHETIC,UTIL,Owner-paid utilities,FIXED_ANNUAL,4800,0,TRUE
+SYNTHETIC,ADMIN,Administrative and miscellaneous,FIXED_ANNUAL,1200,0,TRUE
+SYNTHETIC,MGMT,Property management,COLLECTED_RENT,0,0.08,TRUE
+SYNTHETIC,R_AND_M,Repairs and maintenance,EFFECTIVE_GROSS_INCOME,0,0.05,TRUE
+SYNTHETIC,RESERVE,Replacement reserve,EFFECTIVE_GROSS_INCOME,0,0.05,FALSE
+

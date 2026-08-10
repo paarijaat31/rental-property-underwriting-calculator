@@ -1,0 +1,5 @@
+data_type,scenario,vacancy_rate,annual_rent_growth,annual_expense_growth,exit_cap_rate
+SYNTHETIC,Downside,0.08,0.015,0.04,0.0725
+SYNTHETIC,Base,0.05,0.03,0.03,0.065
+SYNTHETIC,Upside,0.03,0.04,0.025,0.06
+

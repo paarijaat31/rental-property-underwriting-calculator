@@ -1,0 +1,3 @@
+data_type,property_id,ltv,annual_interest_rate,amortization_years,term_years,loan_cost_pct,interest_only_months
+SYNTHETIC,SAMPLE-4PLEX,0.75,0.0675,30,10,0.01,0
+

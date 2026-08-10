@@ -1,0 +1,4 @@
+benchmark_id,series_name,geography,period,value,unit,source_url,retrieved_at,model_use,notes
+RRVRUSQ156N,Rental Vacancy Rate in the United States,United States,2026-Q2,7.3,percent,https://fred.stlouisfed.org/series/RRVRUSQ156N,2026-08-10,context_only,"Census Housing Vacancies and Homeownership series retrieved through FRED; updated 2026-07-28; not a property forecast"
+PMMS30Y,30-Year Fixed-Rate Mortgage Average,United States,2026-08-06,6.69,percent,https://www.freddiemac.com/pmms,2026-08-10,context_only,"Conforming owner-occupied market benchmark; not an investment-property loan quote"
+CUSR0000SEHA,CPI-U Rent of Primary Residence,United States,2026-06,447.397,index_1982_1984_100,https://api.bls.gov/publicAPI/v2/timeseries/data/,2026-08-10,context_only,"Seasonally adjusted rent index; supports historical context, not the modeled 3% growth assumption"
